@@ -1,1 +1,2 @@
-2.53
+version=2.53
+url=https://google.com
